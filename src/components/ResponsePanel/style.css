@@ -1,0 +1,60 @@
+.responsePanel{
+
+background:rgba(18,28,46,.72);
+
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.08);
+
+box-shadow:
+
+0 15px 40px rgba(0,0,0,.35),
+
+0 0 25px rgba(0,200,255,.08);
+
+transition:.3s;
+
+}
+
+.responsePanel h2{
+
+color:#35D6FF;
+
+margin-bottom:10px;
+
+}
+
+.responseField{
+
+display:flex;
+
+flex-direction:column;
+
+gap:8px;
+
+}
+
+
+.responseField label{
+
+color:#C8D4E6;
+
+font-size:15px;
+
+}
+
+.responseField input{
+
+padding:12px;
+
+background:#17263F;
+
+border:1px solid #34527C;
+
+border-radius:8px;
+
+color:#5EF8A5;
+
+font-size:15px;
+
+}

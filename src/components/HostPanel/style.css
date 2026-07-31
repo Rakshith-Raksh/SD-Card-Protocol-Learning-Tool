@@ -1,0 +1,33 @@
+.hostPanel{
+
+background:rgba(18,28,46,.72);
+
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.08);
+
+box-shadow:
+
+0 15px 40px rgba(0,0,0,.35),
+
+0 0 25px rgba(0,200,255,.08);
+
+transition:.3s;
+
+}
+
+.hostPanel h2{
+
+margin-bottom:20px;
+
+color:#2EDBFF;
+
+}
+
+.hostPanel p{
+
+margin:15px 0;
+
+font-size:18px;
+
+}

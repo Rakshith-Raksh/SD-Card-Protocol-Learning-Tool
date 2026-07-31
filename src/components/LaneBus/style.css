@@ -1,0 +1,76 @@
+.laneContainer{
+
+display:flex;
+
+flex-direction:column;
+
+gap:28px;
+
+}
+
+.lane{
+
+height:10px;
+
+background:linear-gradient(
+90deg,
+#284cff,
+#27d8ff
+);
+
+border-radius:20px;
+
+position:relative;
+
+box-shadow:0 0 20px #1db4ff73;
+
+}
+
+.packet{
+
+position:absolute;
+
+top:-18px;
+
+background:linear-gradient(90deg,#00F5FF,#0088FF);
+
+padding:8px 22px;
+
+border-radius:20px;
+
+font-weight:bold;
+
+color:white;
+
+box-shadow:
+
+0 0 20px cyan,
+
+0 0 40px rgba(0,255,255,.45);
+
+}
+.responsePacket{
+
+position:absolute;
+
+right:0;
+
+top:-18px;
+
+background:linear-gradient(90deg,#00FF88,#00D4AA);
+
+padding:8px 22px;
+
+border-radius:20px;
+
+font-weight:bold;
+
+color:#071019;
+
+box-shadow:
+
+0 0 20px #00FF88,
+
+0 0 40px rgba(0,255,136,.45);
+
+}

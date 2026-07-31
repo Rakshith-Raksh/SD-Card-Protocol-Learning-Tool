@@ -1,0 +1,15 @@
+.dashboard{
+
+display:flex;
+
+justify-content:space-around;
+
+align-items:center;
+
+margin-top:40px;
+
+padding:40px;
+
+gap:40px;
+
+}
